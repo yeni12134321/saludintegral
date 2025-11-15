@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Inicio de Sesión</title>
+</head>
+<body>
+
+<form action="proceso.php" method="POST">
+    <fieldset>
+        <legend>Tabla AND</legend>
+
+        <label for="usuario">Usuario</label><br>
+        <input id="usuario" name="usuario" type="text" required><br><br>
+
+        <label for="contrasena">Contraseña</label><br>
+        <input id="contrasena" name="contrasena" type="password" required><br><br>
+
+        <div>
+            <input type="reset" value="Borrar">
+            <input type="submit" value="Ingresar" name="procesa">
+        </div>
+    </fieldset>
+</form>
+
+</body>
+</html>
+
